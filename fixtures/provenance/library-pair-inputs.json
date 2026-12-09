@@ -1,0 +1,90 @@
+[
+  {
+    "approved_source": "https://packagefeedproxy.microsoft.io/nuget/v3/index.json",
+    "package_version": "2.0.8",
+    "source": {
+      "retrieved_at": "2026-12-01T19:47:52.0873765Z",
+      "source_note": "Internal download URL and redirect hosts omitted from this shared record.",
+      "sha256": "c4b05496f5eb4e09e62fdeafa7566fc49a6558e08d06e3a752e08cf990eea236"
+    },
+    "upstream_byte_identity": "Not independently established; acquired through approved Microsoft feed",
+    "package_id": "log4net",
+    "fixture_path": "fixtures/dotnet/log4net/2.0.8/log4net.dll",
+    "member": "lib/net45-full/log4net.dll",
+    "dll_sha256": "af5610c515d2244db98c662636264c8177e89b1afe407f88fd18a41d66f6e7e2",
+    "executed": false,
+    "observed_sha512_base64": "dwvu/YELc2nF5gjAnJMXJToYXVdK8Ma0BfLTEugMTM6l8kFysL9Np5LnwhUV6EKTkbRmVTa0/X1/8oSICcoHHw==",
+    "feed_hash_verified": null,
+    "license_metadata": {
+      "url": "http://logging.apache.org/log4net/license.html",
+      "expression": null
+    },
+    "archive_sha256": "c4b05496f5eb4e09e62fdeafa7566fc49a6558e08d06e3a752e08cf990eea236"
+  },
+  {
+    "approved_source": "https://packagefeedproxy.microsoft.io/nuget/v3/index.json",
+    "package_version": "2.0.10",
+    "source": {
+      "retrieved_at": "2026-12-01T19:47:52.8760849Z",
+      "source_note": "Internal download URL and redirect hosts omitted from this shared record.",
+      "sha256": "bd4a1ca419eea8a7eeb4df093f521fdcf8440b11619dcc45c2b9bd06b33ded86"
+    },
+    "upstream_byte_identity": "Not independently established; acquired through approved Microsoft feed",
+    "package_id": "log4net",
+    "fixture_path": "fixtures/dotnet/log4net/2.0.10/log4net.dll",
+    "member": "lib/net45/log4net.dll",
+    "dll_sha256": "e1de686948d6f5359295c8ad5db8cc86f13f64ecde982ab3a80cf1415f9cff77",
+    "executed": false,
+    "observed_sha512_base64": "6DlDZ5CVY395+PrhX++AV8vO+AoGaNKjG2IQZl3rE/stG62ofYwYuTSzGXJUsjSyq3fcy9nVDCO5yzuTkFDdOw==",
+    "feed_hash_verified": null,
+    "license_metadata": {
+      "url": "https://licenses.nuget.org/Apache-2.0",
+      "expression": "Apache-2.0"
+    },
+    "archive_sha256": "bd4a1ca419eea8a7eeb4df093f521fdcf8440b11619dcc45c2b9bd06b33ded86"
+  },
+  {
+    "approved_source": "https://packagefeedproxy.microsoft.io/nuget/v3/index.json",
+    "package_version": "1.3.2",
+    "source": {
+      "retrieved_at": "2026-12-01T19:47:53.2808483Z",
+      "source_note": "Internal download URL and redirect hosts omitted from this shared record.",
+      "sha256": "8e34a750e540c9744a53e116be26488c03b083a99d69636570f7abbba3b62f7f"
+    },
+    "upstream_byte_identity": "Not independently established; acquired through approved Microsoft feed",
+    "package_id": "SharpZipLib",
+    "fixture_path": "fixtures/dotnet/sharpziplib/1.3.2/ICSharpCode.SharpZipLib.dll",
+    "member": "lib/net45/ICSharpCode.SharpZipLib.dll",
+    "dll_sha256": "177ae290d0eca45583ca882d451bb5f8085dbb377b7187ee74d9ac12c5d14ad4",
+    "executed": false,
+    "observed_sha512_base64": "pB0rpXA+WoTVOL9jp31j/+9sLBtntbCS/kHtSx5OpdKlE08KyKgXiwMDBufLaXsbm8O9w2hxoXFVpUHoIritFQ==",
+    "feed_hash_verified": null,
+    "license_metadata": {
+      "url": "https://licenses.nuget.org/MIT",
+      "expression": "MIT"
+    },
+    "archive_sha256": "8e34a750e540c9744a53e116be26488c03b083a99d69636570f7abbba3b62f7f"
+  },
+  {
+    "approved_source": "https://packagefeedproxy.microsoft.io/nuget/v3/index.json",
+    "package_version": "1.3.3",
+    "source": {
+      "retrieved_at": "2026-12-01T19:47:53.7481527Z",
+      "source_note": "Internal download URL and redirect hosts omitted from this shared record.",
+      "sha256": "1d61104ca87d2adc20ff3225d3bf5d0221fea1bd92856140a8b806e9780832be"
+    },
+    "upstream_byte_identity": "Not independently established; acquired through approved Microsoft feed",
+    "package_id": "SharpZipLib",
+    "fixture_path": "fixtures/dotnet/sharpziplib/1.3.3/ICSharpCode.SharpZipLib.dll",
+    "member": "lib/net45/ICSharpCode.SharpZipLib.dll",
+    "dll_sha256": "c287e9b07a8251828f35914364c89a37db606b0c1d64457f9eb8fa2258f0dee3",
+    "executed": false,
+    "observed_sha512_base64": "X2mW44oxhhRJpJO5OH6RCXq+BvPKk25hjmuRQJFpm3MZvafjkqUyqWwGKH6bPCh4YYPF+8ISrCu90QgJFR5tuw==",
+    "feed_hash_verified": null,
+    "license_metadata": {
+      "url": "https://licenses.nuget.org/MIT",
+      "expression": "MIT"
+    },
+    "archive_sha256": "1d61104ca87d2adc20ff3225d3bf5d0221fea1bd92856140a8b806e9780832be"
+  }
+]

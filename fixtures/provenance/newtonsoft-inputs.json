@@ -1,0 +1,58 @@
+[
+  {
+    "license_url": "https://licenses.nuget.org/MIT",
+    "observed_sha512_base64": "jmVyoEyk0In8r+AObYQyFKVFm7uSRzE0XSHSbEtBJcZDMV6DqJoyB4FLcHwprPVhAh826so0db3DIKXVnpGoPA==",
+    "dll_sha256": "b66749b81e1489fcd8d754b2ad39ebe0db681344e392a3f49dc9235643bdbd06",
+    "metadata_sha256": "16b7edc1530fb13f0497ea921c2df149cf594e84b087707e05ccf56af1bc0d69",
+    "feed_sha512_base64": null,
+    "retrieved_at": "2026-12-01T07:12:32.5876269Z",
+    "upstream_byte_identity": "Not independently established; acquired through approved Microsoft feed",
+    "registration_sha256": "8d44fff3472509b4c861a1b7dbd26b019ee24b2869acd69bf6ff71f7bef2ff12",
+    "approved_source": "https://packagefeedproxy.microsoft.io/nuget/v3/index.json",
+    "source_note": "Internal acquisition endpoints omitted from this shared record.",
+    "fixture_path": "fixtures/dotnet/newtonsoft/12.0.1/Newtonsoft.Json.dll",
+    "nuspec_sha256": "a13a168222ac695d8c431b71df7d94edd3e189d8a70d682d85276ed1203fba3a",
+    "member": "lib/net45/Newtonsoft.Json.dll",
+    "feed_sha512_verified": null,
+    "archive_sha256": "e177f7459ac9a26021de3699ac40095f7a0f98ea30195f320c1f58de1d03c385",
+    "published_at": "2026-07-24T06:29:48Z",
+    "package_id": "Newtonsoft.Json",
+    "version_info": {
+      "CompanyName": "Newtonsoft",
+      "ProductName": "Json.NET",
+      "FileVersion": "12.0.1.22727",
+      "ProductVersion": "12.0.1+509643a8952ce731e0207710c429ad6e67dc43db",
+      "OriginalFilename": "Newtonsoft.Json.dll",
+      "FileDescription": "Json.NET"
+    },
+    "package_version": "12.0.1"
+  },
+  {
+    "license_url": "https://licenses.nuget.org/MIT",
+    "observed_sha512_base64": "g3MbZi6vBTeaI/hEbvR7vBETSd1DWLe9i1E4P+nPY34v5i94zqUqDXvdWC3G+7tYN9SnsdU9zzegrnRz4h7nsQ==",
+    "dll_sha256": "b624949df8b0e3a6153fdfb730a7c6f4990b6592ee0d922e1788433d276610f3",
+    "metadata_sha256": "b41a8e574026b1b91d416fc69e75c721abf34a0231de3a9b363694d5e8b143a3",
+    "feed_sha512_base64": null,
+    "retrieved_at": "2026-12-01T07:12:33.1595746Z",
+    "upstream_byte_identity": "Not independently established; acquired through approved Microsoft feed",
+    "registration_sha256": "8d44fff3472509b4c861a1b7dbd26b019ee24b2869acd69bf6ff71f7bef2ff12",
+    "approved_source": "https://packagefeedproxy.microsoft.io/nuget/v3/index.json",
+    "source_note": "Internal acquisition endpoints omitted from this shared record.",
+    "fixture_path": "fixtures/dotnet/newtonsoft/13.0.1/Newtonsoft.Json.dll",
+    "nuspec_sha256": "4ffea71f07d70dff4c57529871f8fc377bf85e62e93b24f1ae5409ff73570c5e",
+    "member": "lib/net45/Newtonsoft.Json.dll",
+    "feed_sha512_verified": null,
+    "archive_sha256": "2b6b52556e27e1b7913f33eedeb95568110c746bd64afff74357f1683878323a",
+    "published_at": "2026-07-24T20:21:39Z",
+    "package_id": "Newtonsoft.Json",
+    "version_info": {
+      "CompanyName": "Newtonsoft",
+      "ProductName": "Json.NET",
+      "FileVersion": "13.0.1.25517",
+      "ProductVersion": "13.0.1+ae9fe44e1323e91bcbd185ca1a14099fba7c021f",
+      "OriginalFilename": "Newtonsoft.Json.dll",
+      "FileDescription": "Json.NET"
+    },
+    "package_version": "13.0.1"
+  }
+]

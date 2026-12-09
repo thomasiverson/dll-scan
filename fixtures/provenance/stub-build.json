@@ -1,0 +1,62 @@
+[
+  {
+    "fixture_path": "fixtures/dotnet/vulnerable/Telerik.Web.UI.dll",
+    "case": "vulnerable",
+    "version_info": {
+      "CompanyName": "Telerik",
+      "ProductName": "Telerik UI for ASP.NET AJAX",
+      "FileVersion": "2017.1.118.0",
+      "ProductVersion": "2017.1.118.0",
+      "OriginalFilename": "Telerik.Web.UI.dll",
+      "FileDescription": " "
+    },
+    "sha256": "c5bb05eedc5306441e7a66fb40f310c00538a0edd61cb2e74210638971a8ef61",
+    "pre_distribution_sha256": "174e15c4409c874cc2b1b343aeac4ab23da4519ee426d5c8d4b0d13996bbbb01",
+    "distribution_modification": "Replaced the local CodeView PDB filename path with its basename and zero padding; all other bytes, including CLR code and version metadata, are unchanged."
+  },
+  {
+    "fixture_path": "fixtures/dotnet/outside-range/Telerik.Web.UI.dll",
+    "case": "outside-range",
+    "version_info": {
+      "CompanyName": "Telerik",
+      "ProductName": "Telerik UI for ASP.NET AJAX",
+      "FileVersion": "2017.2.711.0",
+      "ProductVersion": "2017.2.711.0",
+      "OriginalFilename": "Telerik.Web.UI.dll",
+      "FileDescription": " "
+    },
+    "sha256": "020ebe12c87dd354335409099fcabba92363ab4d56e962133cce625c2c447139",
+    "pre_distribution_sha256": "9fbd358ac6c04a72f0e0d7fa8d56455aeec92894dc8a6efe5202efac41192d9b",
+    "distribution_modification": "Replaced the local CodeView PDB filename path with its basename and zero padding; all other bytes, including CLR code and version metadata, are unchanged."
+  },
+  {
+    "fixture_path": "fixtures/dotnet/unrelated/Example.Widget.dll",
+    "case": "unrelated",
+    "version_info": {
+      "CompanyName": "Example Corp",
+      "ProductName": "Widget SDK",
+      "FileVersion": "2017.1.118.0",
+      "ProductVersion": "2017.1.118.0",
+      "OriginalFilename": "Example.Widget.dll",
+      "FileDescription": " "
+    },
+    "sha256": "3ab3798ea78a5a91b4263ff1214600272f39e20b36680df317fd53ab3d15deab",
+    "pre_distribution_sha256": "b7d2c56937400712207fc3ba63a0babfc9b545c00a7f81d3f5db4b2cf4d9ba7f",
+    "distribution_modification": "Replaced the local CodeView PDB filename path with its basename and zero padding; all other bytes, including CLR code and version metadata, are unchanged."
+  },
+  {
+    "fixture_path": "fixtures/dotnet/unidentified/Contoso.Internal.dll",
+    "case": "unidentified",
+    "version_info": {
+      "CompanyName": "",
+      "ProductName": "",
+      "FileVersion": "1.0.0.0",
+      "ProductVersion": "1.0.0.0",
+      "OriginalFilename": "Contoso.Internal.dll",
+      "FileDescription": " "
+    },
+    "sha256": "80f8064fbe43d693db98b21372ca8618e05187dcf785705aa3b2b761084d3024",
+    "pre_distribution_sha256": "e09cdc8c9b4dabb37e54eb2e3f2011d44921e0ff5e2f2132f60e4b78db362c6d",
+    "distribution_modification": "Replaced the local CodeView PDB filename path with its basename and zero padding; all other bytes, including CLR code and version metadata, are unchanged."
+  }
+]

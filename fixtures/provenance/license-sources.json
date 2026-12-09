@@ -1,0 +1,38 @@
+[
+  {
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "retrieved_at": "2026-12-07T21:11:44.2690172Z",
+    "url": "https://raw.githubusercontent.com/apache/logging-log4net/cd20f62a742108d3b8c0cb237dcc11d4911d8c0f/LICENSE",
+    "fixture": "log4net-2.0.8"
+  },
+  {
+    "sha256": "14e0ac5d0b985b12b11ac530b2df91e8a8afec56036189b90ce434f0745a75be",
+    "retrieved_at": "2026-12-07T21:11:44.4399923Z",
+    "url": "https://raw.githubusercontent.com/apache/logging-log4net/cd20f62a742108d3b8c0cb237dcc11d4911d8c0f/NOTICE",
+    "fixture": "log4net-2.0.8"
+  },
+  {
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "retrieved_at": "2026-12-07T21:11:44.6091794Z",
+    "url": "https://raw.githubusercontent.com/apache/logging-log4net/2105ec8cc150b32a8607ac3d6e9978a697039ecb/LICENSE",
+    "fixture": "log4net-2.0.10"
+  },
+  {
+    "sha256": "14e0ac5d0b985b12b11ac530b2df91e8a8afec56036189b90ce434f0745a75be",
+    "retrieved_at": "2026-12-07T21:11:44.7805706Z",
+    "url": "https://raw.githubusercontent.com/apache/logging-log4net/2105ec8cc150b32a8607ac3d6e9978a697039ecb/NOTICE",
+    "fixture": "log4net-2.0.10"
+  },
+  {
+    "sha256": "d7fbbc16f871bf24fa5624c7eaf945054b778985f32676dcacba41fddca61133",
+    "retrieved_at": "2026-12-07T21:11:44.9890857Z",
+    "url": "https://raw.githubusercontent.com/icsharpcode/SharpZipLib/34879bef2b28c2b0fa991da64da83057a0b806b7/LICENSE.txt",
+    "fixture": "SharpZipLib-1.3.2"
+  },
+  {
+    "sha256": "d7fbbc16f871bf24fa5624c7eaf945054b778985f32676dcacba41fddca61133",
+    "retrieved_at": "2026-12-07T21:11:45.1749237Z",
+    "url": "https://raw.githubusercontent.com/icsharpcode/SharpZipLib/1b1ab013ce1df02d8f27cf582197759c614d9126/LICENSE.txt",
+    "fixture": "SharpZipLib-1.3.3"
+  }
+]

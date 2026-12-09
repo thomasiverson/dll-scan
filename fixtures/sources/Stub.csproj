@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Deterministic>true</Deterministic>
+    <AssemblyName>$(FixtureAssembly)</AssemblyName>
+    <PathMap>$(MSBuildProjectDirectory)=fixtures</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Marker.cs" />
+    <Compile Include="$(MetadataFile)" />
+  </ItemGroup>
+</Project>
